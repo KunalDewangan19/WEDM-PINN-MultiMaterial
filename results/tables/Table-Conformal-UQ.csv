@@ -1,0 +1,4 @@
+Response,Target Coverage (%),Empirical Coverage (%),Mean Interval Width (MPIW),Median Half-Width,Normalized Quantile q
+MRR (mm3/min),90.0,90.91,8.4529,2.3706,0.4572
+Surface Roughness Ra (um),90.0,91.92,1.1884,0.5991,0.2123
+Kerf Width KW (mm),90.0,90.91,0.0607,0.0312,0.0893

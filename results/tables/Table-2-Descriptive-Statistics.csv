@@ -1,0 +1,21 @@
+Alloy,Response,Mean,SD,Min,Max
+LM5 Aluminum,MRR (mm3/min),4.4111,1.5268,2.26,7.09
+LM5 Aluminum,Ra (um),3.4767,0.3772,2.76,3.96
+LM5 Aluminum,KW (mm),0.3,0.012,0.286,0.313
+LM5 Aluminum,Overcut (mm),0.025,0.006,0.018,0.0315
+Nimonic 263,MRR (mm3/min),4.09,2.4156,0.328,8.123
+Nimonic 263,Ra (um),3.1854,0.6842,1.79,4.496
+Nimonic 263,KW (mm),0.3617,0.0244,0.3261,0.4136
+Nimonic 263,Overcut (mm),0.0558,0.0122,0.0381,0.0818
+Mg-4Li-0.5Sr,MRR (mm3/min),23.3894,10.1764,8.485,44.242
+Mg-4Li-0.5Sr,Ra (um),3.793,0.4445,3.04,4.62
+Mg-4Li-0.5Sr,KW (mm),0.3472,0.0272,0.282,0.39
+Mg-4Li-0.5Sr,Overcut (mm),0.0836,0.0136,0.051,0.105
+Pure Tungsten,MRR (mm3/min),0.2455,0.0299,0.204,0.298
+Pure Tungsten,Ra (um),1.5315,0.2371,1.229,1.834
+Pure Tungsten,KW (mm),0.341,0.007,0.329,0.35
+Pure Tungsten,Overcut (mm),0.0455,0.0035,0.0395,0.05
+Ti-6Al-4V,MRR (mm3/min),5.0434,0.8166,4.009,6.837
+Ti-6Al-4V,Ra (um),2.109,0.3849,1.56,2.98
+Ti-6Al-4V,KW (mm),0.3012,0.0523,0.235,0.419
+Ti-6Al-4V,Overcut (mm),0.0506,0.0262,0.0175,0.1095

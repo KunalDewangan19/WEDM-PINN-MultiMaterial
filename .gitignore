@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.docx
+*.ipynb
+.ipynb_checkpoints/

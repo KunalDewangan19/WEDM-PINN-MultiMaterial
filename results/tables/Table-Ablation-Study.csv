@@ -1,0 +1,5 @@
+Variant,MRR R2,Ra R2,KW R2,Mean R2,Mean MAPE (%),KW > dw (%),Monotonicity +10% (%)
+A0: Pure MLP (No Physics),0.8762,0.8129,0.7779,0.8223,12.32,100.0,93.7
+A1: MLP + Hard BC,0.8701,0.8129,0.7761,0.8197,12.48,100.0,93.7
+A2: MLP + Hard BC + Phys,0.8736,0.8124,0.7634,0.8165,12.64,100.0,93.8
+A3: Full PINN (+ Chain-Rule Mono),0.8866,0.8199,0.7816,0.8294,12.46,100.0,95.0

@@ -1,0 +1,551 @@
+{
+  "n_samples": 99,
+  "n_alloys": 5,
+  "spark_params": {
+    "Vg": 45.0,
+    "Ip": 6.0,
+    "Ton_us": 20.0,
+    "Toff_us": 12.0,
+    "Fc": 0.14,
+    "h_vap": 35000000.0,
+    "gauss_norm": 4.5506,
+    "rp_end_um": 16.47
+  },
+  "pinn_phys_coeffs": {
+    "mrr": [
+      8.229093006268098,
+      1.1184404346424002,
+      0.05,
+      -0.6350057689912566
+    ],
+    "ra": [
+      5.052515120760139,
+      -7.341951565413655,
+      0.9483753165678339
+    ],
+    "kw": [
+      0.11037312977678289,
+      0.1537074302372966
+    ]
+  },
+  "pinn_n_params": 1379,
+  "pinn_full_fit": [
+    {
+      "Response": "MRR (mm3/min)",
+      "R2": 0.9705,
+      "Adj_R2": 0.9651,
+      "MAE": 0.9312,
+      "MSE": 3.2262,
+      "RMSE": 1.7962,
+      "MAPE": 11.0056,
+      "nRMSE": 20.0399,
+      "Willmott_d": 0.9921
+    },
+    {
+      "Response": "Surface Roughness Ra (um)",
+      "R2": 0.9488,
+      "Adj_R2": 0.9395,
+      "MAE": 0.1367,
+      "MSE": 0.0487,
+      "RMSE": 0.2208,
+      "MAPE": 5.9422,
+      "nRMSE": 7.995,
+      "Willmott_d": 0.9865
+    },
+    {
+      "Response": "Kerf Width KW (mm)",
+      "R2": 0.9144,
+      "Adj_R2": 0.8989,
+      "MAE": 0.0079,
+      "MSE": 0.0001,
+      "RMSE": 0.0119,
+      "MAPE": 2.5024,
+      "nRMSE": 3.6139,
+      "Willmott_d": 0.9764
+    }
+  ],
+  "cv5_benchmark": [
+    {
+      "Model": "PINN",
+      "Response": "MRR (mm3/min)",
+      "R2": 0.914,
+      "MAE": 1.665,
+      "MSE": 9.39487,
+      "RMSE": 3.0651,
+      "MAPE (%)": 19.31,
+      "nRMSE (%)": 34.2,
+      "Willmott d": 0.9756
+    },
+    {
+      "Model": "PINN",
+      "Response": "Surface Roughness Ra (um)",
+      "R2": 0.8318,
+      "MAE": 0.2539,
+      "MSE": 0.16006,
+      "RMSE": 0.4001,
+      "MAPE (%)": 10.36,
+      "nRMSE (%)": 14.49,
+      "Willmott d": 0.9555
+    },
+    {
+      "Model": "PINN",
+      "Response": "Kerf Width KW (mm)",
+      "R2": 0.8092,
+      "MAE": 0.013,
+      "MSE": 0.00032,
+      "RMSE": 0.0178,
+      "MAPE (%)": 4.09,
+      "nRMSE (%)": 5.4,
+      "Willmott d": 0.9431
+    },
+    {
+      "Model": "ANN (MLP)",
+      "Response": "MRR (mm3/min)",
+      "R2": 0.7562,
+      "MAE": 2.7318,
+      "MSE": 26.63711,
+      "RMSE": 5.1611,
+      "MAPE (%)": 27.62,
+      "nRMSE (%)": 57.58,
+      "Willmott d": 0.9219
+    },
+    {
+      "Model": "ANN (MLP)",
+      "Response": "Surface Roughness Ra (um)",
+      "R2": 0.7929,
+      "MAE": 0.3189,
+      "MSE": 0.19705,
+      "RMSE": 0.4439,
+      "MAPE (%)": 12.33,
+      "nRMSE (%)": 16.07,
+      "Willmott d": 0.9439
+    },
+    {
+      "Model": "ANN (MLP)",
+      "Response": "Kerf Width KW (mm)",
+      "R2": 0.646,
+      "MAE": 0.0182,
+      "MSE": 0.00059,
+      "RMSE": 0.0243,
+      "MAPE (%)": 5.63,
+      "nRMSE (%)": 7.35,
+      "Willmott d": 0.8855
+    },
+    {
+      "Model": "SVR (RBF)",
+      "Response": "MRR (mm3/min)",
+      "R2": 0.7414,
+      "MAE": 2.8037,
+      "MSE": 28.24922,
+      "RMSE": 5.315,
+      "MAPE (%)": 26.5,
+      "nRMSE (%)": 59.3,
+      "Willmott d": 0.9203
+    },
+    {
+      "Model": "SVR (RBF)",
+      "Response": "Surface Roughness Ra (um)",
+      "R2": 0.7551,
+      "MAE": 0.3683,
+      "MSE": 0.23303,
+      "RMSE": 0.4827,
+      "MAPE (%)": 14.15,
+      "nRMSE (%)": 17.48,
+      "Willmott d": 0.9314
+    },
+    {
+      "Model": "SVR (RBF)",
+      "Response": "Kerf Width KW (mm)",
+      "R2": 0.3936,
+      "MAE": 0.0221,
+      "MSE": 0.00101,
+      "RMSE": 0.0318,
+      "MAPE (%)": 6.69,
+      "nRMSE (%)": 9.62,
+      "Willmott d": 0.8024
+    },
+    {
+      "Model": "Random Forest",
+      "Response": "MRR (mm3/min)",
+      "R2": 0.922,
+      "MAE": 1.5734,
+      "MSE": 8.5252,
+      "RMSE": 2.9198,
+      "MAPE (%)": 19.43,
+      "nRMSE (%)": 32.58,
+      "Willmott d": 0.9783
+    },
+    {
+      "Model": "Random Forest",
+      "Response": "Surface Roughness Ra (um)",
+      "R2": 0.8646,
+      "MAE": 0.2287,
+      "MSE": 0.12883,
+      "RMSE": 0.3589,
+      "MAPE (%)": 8.24,
+      "nRMSE (%)": 13.0,
+      "Willmott d": 0.9629
+    },
+    {
+      "Model": "Random Forest",
+      "Response": "Kerf Width KW (mm)",
+      "R2": 0.7874,
+      "MAE": 0.0136,
+      "MSE": 0.00035,
+      "RMSE": 0.0188,
+      "MAPE (%)": 4.34,
+      "nRMSE (%)": 5.69,
+      "Willmott d": 0.9303
+    },
+    {
+      "Model": "XGBoost",
+      "Response": "MRR (mm3/min)",
+      "R2": 0.9474,
+      "MAE": 1.3664,
+      "MSE": 5.74706,
+      "RMSE": 2.3973,
+      "MAPE (%)": 17.54,
+      "nRMSE (%)": 26.75,
+      "Willmott d": 0.9857
+    },
+    {
+      "Model": "XGBoost",
+      "Response": "Surface Roughness Ra (um)",
+      "R2": 0.8577,
+      "MAE": 0.236,
+      "MSE": 0.13541,
+      "RMSE": 0.368,
+      "MAPE (%)": 8.78,
+      "nRMSE (%)": 13.33,
+      "Willmott d": 0.9616
+    },
+    {
+      "Model": "XGBoost",
+      "Response": "Kerf Width KW (mm)",
+      "R2": 0.7742,
+      "MAE": 0.014,
+      "MSE": 0.00038,
+      "RMSE": 0.0194,
+      "MAPE (%)": 4.44,
+      "nRMSE (%)": 5.87,
+      "Willmott d": 0.9296
+    },
+    {
+      "Model": "GPR",
+      "Response": "MRR (mm3/min)",
+      "R2": 0.9262,
+      "MAE": 1.6754,
+      "MSE": 8.06395,
+      "RMSE": 2.8397,
+      "MAPE (%)": 18.81,
+      "nRMSE (%)": 31.68,
+      "Willmott d": 0.9808
+    },
+    {
+      "Model": "GPR",
+      "Response": "Surface Roughness Ra (um)",
+      "R2": 0.7316,
+      "MAE": 0.3718,
+      "MSE": 0.25531,
+      "RMSE": 0.5053,
+      "MAPE (%)": 14.48,
+      "nRMSE (%)": 18.3,
+      "Willmott d": 0.923
+    },
+    {
+      "Model": "GPR",
+      "Response": "Kerf Width KW (mm)",
+      "R2": 0.3492,
+      "MAE": 0.0239,
+      "MSE": 0.00109,
+      "RMSE": 0.0329,
+      "MAPE (%)": 7.52,
+      "nRMSE (%)": 9.96,
+      "Willmott d": 0.6989
+    }
+  ],
+  "conformal_uq": [
+    {
+      "Response": "MRR (mm3/min)",
+      "Target Coverage (%)": 90.0,
+      "Empirical Coverage (%)": 90.91,
+      "Mean Interval Width (MPIW)": 8.4529,
+      "Median Half-Width": 2.3706,
+      "Normalized Quantile q": 0.4572
+    },
+    {
+      "Response": "Surface Roughness Ra (um)",
+      "Target Coverage (%)": 90.0,
+      "Empirical Coverage (%)": 91.92,
+      "Mean Interval Width (MPIW)": 1.1884,
+      "Median Half-Width": 0.5991,
+      "Normalized Quantile q": 0.2123
+    },
+    {
+      "Response": "Kerf Width KW (mm)",
+      "Target Coverage (%)": 90.0,
+      "Empirical Coverage (%)": 90.91,
+      "Mean Interval Width (MPIW)": 0.0607,
+      "Median Half-Width": 0.0312,
+      "Normalized Quantile q": 0.0893
+    }
+  ],
+  "ablation": [
+    {
+      "Variant": "A0: Pure MLP (No Physics)",
+      "MRR R2": 0.8762,
+      "Ra R2": 0.8129,
+      "KW R2": 0.7779,
+      "Mean R2": 0.8223,
+      "Mean MAPE (%)": 12.32,
+      "KW > dw (%)": 100.0,
+      "Monotonicity +10% (%)": 93.7
+    },
+    {
+      "Variant": "A1: MLP + Hard BC",
+      "MRR R2": 0.8701,
+      "Ra R2": 0.8129,
+      "KW R2": 0.7761,
+      "Mean R2": 0.8197,
+      "Mean MAPE (%)": 12.48,
+      "KW > dw (%)": 100.0,
+      "Monotonicity +10% (%)": 93.7
+    },
+    {
+      "Variant": "A2: MLP + Hard BC + Phys",
+      "MRR R2": 0.8736,
+      "Ra R2": 0.8124,
+      "KW R2": 0.7634,
+      "Mean R2": 0.8165,
+      "Mean MAPE (%)": 12.64,
+      "KW > dw (%)": 100.0,
+      "Monotonicity +10% (%)": 93.8
+    },
+    {
+      "Variant": "A3: Full PINN (+ Chain-Rule Mono)",
+      "MRR R2": 0.8866,
+      "Ra R2": 0.8199,
+      "KW R2": 0.7816,
+      "Mean R2": 0.8294,
+      "Mean MAPE (%)": 12.46,
+      "KW > dw (%)": 100.0,
+      "Monotonicity +10% (%)": 95.0
+    }
+  ],
+  "pde_verification": {
+    "r2_field": 0.9984,
+    "mae_K": 11.7,
+    "rel_l2_pct": 3.39
+  },
+  "spark_summary": [
+    {
+      "Alloy": "LM5 Aluminum",
+      "Tm (K)": 908.15,
+      "Tb (K)": 2743.0,
+      "alpha (mm2/s)": 57.86,
+      "Hm (MJ/m3)": 2485.7,
+      "Peak Temp at 20 us (K)": 5724.4,
+      "Crater Depth zc (um)": 21.32,
+      "Crater Radius rc (um)": 23.75,
+      "Melt Volume Vc (um3)": 28506.9,
+      "Rp at 20 us (um)": 16.47,
+      "Time Steps": 12527
+    },
+    {
+      "Alloy": "Nimonic 263",
+      "Tm (K)": 1628.15,
+      "Tb (K)": 3186.0,
+      "alpha (mm2/s)": 3.04,
+      "Hm (MJ/m3)": 7550.2,
+      "Peak Temp at 20 us (K)": 8665.7,
+      "Crater Depth zc (um)": 9.47,
+      "Crater Radius rc (um)": 16.25,
+      "Melt Volume Vc (um3)": 5487.5,
+      "Rp at 20 us (um)": 16.47,
+      "Time Steps": 658
+    },
+    {
+      "Alloy": "Mg-4Li-0.5Sr",
+      "Tm (K)": 868.15,
+      "Tb (K)": 1380.0,
+      "alpha (mm2/s)": 49.53,
+      "Hm (MJ/m3)": 1572.1,
+      "Peak Temp at 20 us (K)": 5365.2,
+      "Crater Depth zc (um)": 18.95,
+      "Crater Radius rc (um)": 21.25,
+      "Melt Volume Vc (um3)": 21136.0,
+      "Rp at 20 us (um)": 16.47,
+      "Time Steps": 10724
+    },
+    {
+      "Alloy": "Pure Tungsten",
+      "Tm (K)": 3695.15,
+      "Tb (K)": 5828.0,
+      "alpha (mm2/s)": 68.08,
+      "Hm (MJ/m3)": 12327.8,
+      "Peak Temp at 20 us (K)": 7270.4,
+      "Crater Depth zc (um)": 4.74,
+      "Crater Radius rc (um)": 8.75,
+      "Melt Volume Vc (um3)": 1139.3,
+      "Rp at 20 us (um)": 16.47,
+      "Time Steps": 14740
+    },
+    {
+      "Alloy": "Ti-6Al-4V",
+      "Tm (K)": 1933.15,
+      "Tb (K)": 3560.0,
+      "alpha (mm2/s)": 2.7,
+      "Hm (MJ/m3)": 5323.1,
+      "Peak Temp at 20 us (K)": 9206.6,
+      "Crater Depth zc (um)": 9.47,
+      "Crater Radius rc (um)": 16.25,
+      "Melt Volume Vc (um3)": 5359.6,
+      "Rp at 20 us (um)": 16.47,
+      "Time Steps": 585
+    }
+  ],
+  "grid_independence": [
+    {
+      "Grid": "Coarse",
+      "Nodes (nr x nz)": "33 x 25",
+      "Total Nodes": 825,
+      "Time Steps": 259,
+      "dt (ns)": 123.55,
+      "Peak Temp (K)": 9210.5,
+      "Crater Depth (um)": 9.38,
+      "Crater Radius (um)": 16.87,
+      "Melt Volume (um3)": 5591.4,
+      "Rel Diff Peak T (%)": 0.1,
+      "Rel Diff Vol (%)": 11.61
+    },
+    {
+      "Grid": "Medium",
+      "Nodes (nr x nz)": "49 x 39",
+      "Total Nodes": 1911,
+      "Time Steps": 616,
+      "dt (ns)": 51.95,
+      "Peak Temp (K)": 9204.8,
+      "Crater Depth (um)": 9.47,
+      "Crater Radius (um)": 16.25,
+      "Melt Volume (um3)": 5359.6,
+      "Rel Diff Peak T (%)": 0.04,
+      "Rel Diff Vol (%)": 6.98
+    },
+    {
+      "Grid": "Fine",
+      "Nodes (nr x nz)": "65 x 51",
+      "Total Nodes": 3315,
+      "Time Steps": 1080,
+      "dt (ns)": 29.63,
+      "Peak Temp (K)": 9201.2,
+      "Crater Depth (um)": 9.0,
+      "Crater Radius (um)": 16.87,
+      "Melt Volume (um3)": 5009.9,
+      "Rel Diff Peak T (%)": 0.0,
+      "Rel Diff Vol (%)": 0.0
+    }
+  ],
+  "topsis_optima": [
+    {
+      "Alloy": "LM5 Aluminum",
+      "Pareto Pts": 105,
+      "Ton (us)": 118.45,
+      "Toff (us)": 46.32,
+      "Vg (V)": 20.35,
+      "Wf (m/min)": 8.97,
+      "Ip (A)": 4.0,
+      "Pred MRR": 6.23,
+      "MRR SD": 0.461,
+      "Pred Ra": 3.63,
+      "Pred KW": 0.3138,
+      "TOPSIS C* (Eq)": 0.7892,
+      "TOPSIS C* (Ent)": 0.9898,
+      "Entropy w (MRR,Ra,KW)": "(0.95,0.04,0.01)",
+      "Best Exp ID": 8,
+      "Exp MRR": 7.09,
+      "Exp Ra": 3.63,
+      "Exp KW": 0.313
+    },
+    {
+      "Alloy": "Nimonic 263",
+      "Pareto Pts": 168,
+      "Ton (us)": 7.93,
+      "Toff (us)": 10.23,
+      "Vg (V)": 42.62,
+      "Wf (m/min)": 1.38,
+      "Ip (A)": 4.0,
+      "Pred MRR": 17.076,
+      "MRR SD": 1.101,
+      "Pred Ra": 4.076,
+      "Pred KW": 0.3582,
+      "TOPSIS C* (Eq)": 0.765,
+      "TOPSIS C* (Ent)": 0.9759,
+      "Entropy w (MRR,Ra,KW)": "(0.92,0.07,0.00)",
+      "Best Exp ID": 12,
+      "Exp MRR": 7.04,
+      "Exp Ra": 2.934,
+      "Exp KW": 0.3554
+    },
+    {
+      "Alloy": "Mg-4Li-0.5Sr",
+      "Pareto Pts": 137,
+      "Ton (us)": 47.78,
+      "Toff (us)": 20.16,
+      "Vg (V)": 31.35,
+      "Wf (m/min)": 4.27,
+      "Ip (A)": 3.98,
+      "Pred MRR": 44.477,
+      "MRR SD": 2.377,
+      "Pred Ra": 4.575,
+      "Pred KW": 0.3791,
+      "TOPSIS C* (Eq)": 0.7375,
+      "TOPSIS C* (Ent)": 0.9725,
+      "Entropy w (MRR,Ra,KW)": "(0.89,0.08,0.03)",
+      "Best Exp ID": 49,
+      "Exp MRR": 44.242,
+      "Exp Ra": 4.62,
+      "Exp KW": 0.388
+    },
+    {
+      "Alloy": "Pure Tungsten",
+      "Pareto Pts": 41,
+      "Ton (us)": 0.47,
+      "Toff (us)": 14.3,
+      "Vg (V)": 42.04,
+      "Wf (m/min)": 8.53,
+      "Ip (A)": 4.0,
+      "Pred MRR": 0.268,
+      "MRR SD": 0.009,
+      "Pred Ra": 1.551,
+      "Pred KW": 0.3427,
+      "TOPSIS C* (Eq)": 0.7321,
+      "TOPSIS C* (Ent)": 0.9085,
+      "Entropy w (MRR,Ra,KW)": "(0.77,0.22,0.01)",
+      "Best Exp ID": 53,
+      "Exp MRR": 0.242,
+      "Exp Ra": 1.229,
+      "Exp KW": 0.339
+    },
+    {
+      "Alloy": "Ti-6Al-4V",
+      "Pareto Pts": 79,
+      "Ton (us)": 110.66,
+      "Toff (us)": 50.35,
+      "Vg (V)": 40.13,
+      "Wf (m/min)": 6.0,
+      "Ip (A)": 41.57,
+      "Pred MRR": 4.613,
+      "MRR SD": 0.16,
+      "Pred Ra": 1.666,
+      "Pred KW": 0.2413,
+      "TOPSIS C* (Eq)": 0.6436,
+      "TOPSIS C* (Ent)": 0.7149,
+      "Entropy w (MRR,Ra,KW)": "(0.26,0.40,0.33)",
+      "Best Exp ID": 97,
+      "Exp MRR": 4.009,
+      "Exp Ra": 1.56,
+      "Exp KW": 0.235
+    }
+  ],
+  "elapsed_sec": 536.1
+}

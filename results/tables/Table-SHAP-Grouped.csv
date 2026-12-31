@@ -1,0 +1,19 @@
+Response,Model,Electrical & Pulse (%),Wire & Kinematics (%),Thermophysical Props. (%)
+MRR,PINN,47.07,8.01,44.92
+MRR,ANN (MLP),34.1,19.16,46.74
+MRR,SVR (RBF),33.88,16.98,49.14
+MRR,Random Forest,31.41,11.0,57.59
+MRR,XGBoost,37.45,50.2,12.36
+MRR,GPR,45.67,6.16,48.17
+Ra,PINN,47.46,21.83,30.72
+Ra,ANN (MLP),56.62,14.77,28.61
+Ra,SVR (RBF),45.54,12.6,41.86
+Ra,Random Forest,24.38,2.06,73.56
+Ra,XGBoost,27.36,4.09,68.55
+Ra,GPR,40.9,7.89,51.21
+KW,PINN,42.23,12.84,44.93
+KW,ANN (MLP),42.69,6.58,50.73
+KW,SVR (RBF),32.09,20.27,47.64
+KW,Random Forest,92.46,2.92,4.62
+KW,XGBoost,92.27,6.31,1.42
+KW,GPR,53.48,15.05,31.46

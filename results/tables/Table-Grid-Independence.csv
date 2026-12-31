@@ -1,0 +1,4 @@
+Grid,Nodes (nr x nz),Total Nodes,Time Steps,dt (ns),Peak Temp (K),Crater Depth (um),Crater Radius (um),Melt Volume (um3),Rel Diff Peak T (%),Rel Diff Vol (%)
+Coarse,33 x 25,825,259,123.55,9210.5,9.38,16.87,5591.4,0.1,11.61
+Medium,49 x 39,1911,616,51.95,9204.8,9.47,16.25,5359.6,0.04,6.98
+Fine,65 x 51,3315,1080,29.63,9201.2,9.0,16.87,5009.9,0.0,0.0

@@ -1,0 +1,31 @@
+Held-Out Alloy,Model,MRR MAPE (%),Ra MAPE (%),KW MAPE (%),KW > dw (%)
+LM5 Aluminum,PINN,536.0,89.7,135.8,100.0
+LM5 Aluminum,ANN (MLP),1013.1,92.0,146.5,100.0
+LM5 Aluminum,SVR (RBF),137.8,14.1,31.0,100.0
+LM5 Aluminum,Random Forest,522.7,24.9,22.6,100.0
+LM5 Aluminum,XGBoost,109.1,21.1,11.9,100.0
+LM5 Aluminum,GPR,6114.9,9.3,34.4,100.0
+Nimonic 263,PINN,81.6,93.4,29.5,100.0
+Nimonic 263,ANN (MLP),75.6,77.8,98.2,0.0
+Nimonic 263,SVR (RBF),80.6,49.2,30.3,43.8
+Nimonic 263,Random Forest,85.3,43.4,9.4,100.0
+Nimonic 263,XGBoost,82.3,43.5,10.6,100.0
+Nimonic 263,GPR,99.6,281.7,9.8,100.0
+Mg-4Li-0.5Sr,PINN,98.1,94.7,46.7,100.0
+Mg-4Li-0.5Sr,ANN (MLP),94.2,89.5,86.5,0.0
+Mg-4Li-0.5Sr,SVR (RBF),92.1,37.8,18.8,100.0
+Mg-4Li-0.5Sr,Random Forest,77.8,11.8,12.1,100.0
+Mg-4Li-0.5Sr,XGBoost,68.2,10.8,7.1,100.0
+Mg-4Li-0.5Sr,GPR,92.1,35.3,9.8,100.0
+Pure Tungsten,PINN,1510.0,224.8,31.8,100.0
+Pure Tungsten,ANN (MLP),566.8,92.1,3.8,100.0
+Pure Tungsten,SVR (RBF),1302.1,121.5,1.8,100.0
+Pure Tungsten,Random Forest,213.8,87.3,1.9,100.0
+Pure Tungsten,XGBoost,206.2,134.2,2.1,100.0
+Pure Tungsten,GPR,395.7,102.8,3.6,100.0
+Ti-6Al-4V,PINN,56.6,114.8,18.0,100.0
+Ti-6Al-4V,ANN (MLP),381.7,157.6,31.1,100.0
+Ti-6Al-4V,SVR (RBF),30.8,61.0,22.0,100.0
+Ti-6Al-4V,Random Forest,22.8,75.8,18.0,100.0
+Ti-6Al-4V,XGBoost,266.0,83.4,15.6,100.0
+Ti-6Al-4V,GPR,28.6,48.2,21.5,100.0

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or curated multi-material WEDM dataset, please cite it using the metadata below."
+title: "Multi-Material Physics-Informed Neural Network Framework for Wire Electrical Discharge Machining (WEDM)"
+version: "2.0.0"
+date-released: "2026-12-29"
+license: MIT
+authors:
+  - family-names: "Authors"
+    given-names: "Corresponding"
+keywords:
+  - "wire electrical discharge machining"
+  - "physics-informed neural network"
+  - "electro-thermal simulation"
+  - "explainable AI"
+  - "conformal prediction"
+  - "multi-objective optimization"

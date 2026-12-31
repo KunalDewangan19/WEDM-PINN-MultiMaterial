@@ -1,0 +1,16 @@
+Response,Friedman chi2,Friedman p,Comparison,Wilcoxon W,Median dRMSE (PINN-Ref),Raw p,Holm p
+MRR (mm3/min),62.39,3.89e-12,PINN vs ANN (MLP),5.0,-1.0563,0.0006,0.0018
+MRR (mm3/min),62.39,3.89e-12,PINN vs SVR (RBF),0.0,-1.8741,0.0001,0.0003
+MRR (mm3/min),62.39,3.89e-12,PINN vs Random Forest,13.0,0.6858,0.0054,0.0107
+MRR (mm3/min),62.39,3.89e-12,PINN vs XGBoost,1.0,1.583,0.0001,0.0005
+MRR (mm3/min),62.39,3.89e-12,PINN vs GPR,14.0,0.9465,0.0067,0.0067
+Surface Roughness Ra (um),61.171,6.96e-12,PINN vs ANN (MLP),32.0,-0.0188,0.1205,0.1205
+Surface Roughness Ra (um),61.171,6.96e-12,PINN vs SVR (RBF),0.0,-0.1044,0.0001,0.0003
+Surface Roughness Ra (um),61.171,6.96e-12,PINN vs Random Forest,14.0,0.0367,0.0067,0.0201
+Surface Roughness Ra (um),61.171,6.96e-12,PINN vs XGBoost,15.0,0.0369,0.0084,0.0167
+Surface Roughness Ra (um),61.171,6.96e-12,PINN vs GPR,0.0,-0.0977,0.0001,0.0002
+Kerf Width KW (mm),48.41,2.93e-09,PINN vs ANN (MLP),18.0,-0.002,0.0151,0.0452
+Kerf Width KW (mm),48.41,2.93e-09,PINN vs SVR (RBF),2.0,-0.009,0.0002,0.0007
+Kerf Width KW (mm),48.41,2.93e-09,PINN vs Random Forest,57.0,0.0014,0.8904,1.0000
+Kerf Width KW (mm),48.41,2.93e-09,PINN vs XGBoost,58.0,0.0001,0.9341,0.9341
+Kerf Width KW (mm),48.41,2.93e-09,PINN vs GPR,0.0,-0.0141,0.0001,0.0003
